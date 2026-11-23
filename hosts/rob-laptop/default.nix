@@ -13,6 +13,7 @@
     ../../modules/bluetooth.nix
     ../../modules/desktop.nix
     ../../modules/development.nix
+    ../../modules/legion-kb-off.nix
     ../../modules/printing.nix
     (modulesPath + "/installer/scan/not-detected.nix")
   ];
