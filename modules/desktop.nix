@@ -17,7 +17,6 @@
     qt6Packages.qt6ct
     swaybg
     swayidle
-    waybar
     wl-clipboard
     wlr-randr
     wlopm

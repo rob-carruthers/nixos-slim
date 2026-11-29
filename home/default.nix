@@ -9,5 +9,6 @@
   imports = [
     ./labwc.nix
     ./starship.nix
+    ./waybar.nix
   ];
 }
