@@ -81,4 +81,6 @@
     evtest
   ];
 
+  home-manager.users.rob.imports = [ ./home ];
+
 }

@@ -88,4 +88,6 @@
       mpd
     ];
   };
+
+  home-manager.users.rob.imports = [ ./home ];
 }
