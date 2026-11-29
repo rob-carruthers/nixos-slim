@@ -13,7 +13,6 @@
   ];
   environment.systemPackages = with pkgs; [
     ghostty
-    labwc
     pavucontrol
     qt6Packages.qt6ct
     swaybg

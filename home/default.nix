@@ -6,5 +6,8 @@
 
   programs.home-manager.enable = true;
 
-  imports = [ ./starship.nix ];
+  imports = [
+    ./labwc.nix
+    ./starship.nix
+  ];
 }
