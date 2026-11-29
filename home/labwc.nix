@@ -17,7 +17,7 @@
       focus.followMouse = "yes";
       keyboard = {
         default = true;
-        numlock = true;
+        numlock = "yes";
         repeatDelay = 400;
         keybind = [
           {
