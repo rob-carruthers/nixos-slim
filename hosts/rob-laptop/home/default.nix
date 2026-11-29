@@ -1,1 +1,3 @@
-{ }
+{
+  imports = [ ./labwc.nix ];
+}
