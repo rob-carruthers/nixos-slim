@@ -1,5 +1,4 @@
-{ pkgs, host, ... }: {
-
+{
   home.username = "rob";
   home.homeDirectory = "/home/rob";
   home.stateVersion = "26.05";
