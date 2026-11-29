@@ -12,7 +12,6 @@
     nerd-fonts.jetbrains-mono
   ];
   environment.systemPackages = with pkgs; [
-    ghostty
     pavucontrol
     qt6Packages.qt6ct
     swaybg
