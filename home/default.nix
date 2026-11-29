@@ -7,6 +7,7 @@
   programs.home-manager.enable = true;
 
   imports = [
+    ./bash.nix
     ./ghostty.nix
     ./labwc.nix
     ./starship.nix
