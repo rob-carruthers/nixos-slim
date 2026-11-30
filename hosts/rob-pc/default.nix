@@ -84,4 +84,6 @@
   };
 
   home-manager.users.rob.imports = [ ./home ];
+  # Enable local access to MPD
+  networking.firewall.allowedTCPPorts = [ 6600 ];
 }

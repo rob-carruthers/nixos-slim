@@ -6,6 +6,7 @@
     musicDirectory = "/mnt/data.disk/Music";
 
     network.listenAddress = "any";
+    network.port = 6600;
 
     extraConfig = ''
       zeroconf_enabled		"yes"
