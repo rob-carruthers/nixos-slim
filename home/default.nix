@@ -11,6 +11,7 @@
     ./helix.nix
     ./labwc.nix
     ./starship.nix
+    ./tmux.nix
     ./waybar.nix
   ];
 }
