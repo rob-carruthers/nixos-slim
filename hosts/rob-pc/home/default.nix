@@ -1,3 +1,3 @@
 {
-  imports = [ "./labwc.nix" ];
+  imports = [ ./labwc.nix ];
 }
