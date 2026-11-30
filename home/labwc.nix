@@ -1,10 +1,10 @@
-{ pkgs, ... }:
+{ lib, pkgs, ... }:
 
 {
   wayland.windowManager.labwc = {
     enable = true;
     autostart = [
-      "waybar &"
+      "${lib.getExe pkgs.waybar} &"
     ];
     environment = [
       "XCURSOR_THEME=graphite-dark-nord"
