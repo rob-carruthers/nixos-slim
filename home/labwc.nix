@@ -6,6 +6,7 @@
     enable = true;
     autostart = [
       "${lib.getExe pkgs.waybar} &"
+      "${lib.getExe pkgs.swaybg} -c 3b4252 &"
     ];
     environment = [
       "QT_QPA_PLATFORMTHEME=qt6ct"

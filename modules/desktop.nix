@@ -14,7 +14,6 @@
   environment.systemPackages = with pkgs; [
     pavucontrol
     qt6Packages.qt6ct
-    swaybg
     swayidle
     wl-clipboard
     wlopm
