@@ -12,15 +12,9 @@
     nerd-fonts.jetbrains-mono
   ];
   environment.systemPackages = with pkgs; [
-    ghostty
-    labwc
     pavucontrol
-    qt6Packages.qt6ct
-    swaybg
     swayidle
-    waybar
     wl-clipboard
-    wlr-randr
     wlopm
     wofi
   ];

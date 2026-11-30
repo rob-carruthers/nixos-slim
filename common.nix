@@ -7,6 +7,7 @@
   ];
 
   nixpkgs.config.allowUnfree = true;
+  nixpkgs.overlays = [ (import ./overlays/memphis98.nix) ];
   nix.settings.experimental-features = [
     "nix-command"
     "flakes"
@@ -69,4 +70,5 @@
   };
 
   system.stateVersion = "26.05"; # Did you read the comment?
+  programs.dconf.enable = true;
 }
