@@ -2,6 +2,11 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
+    helix-config = {
+      url = "github:rob-carruthers/helix";
+      flake = false;
+    };
+
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -14,8 +19,9 @@
   };
 
   outputs =
-    {
+    inputs@{
       nixpkgs,
+      helix-config,
       home-manager,
       bootvine,
       ...
@@ -35,6 +41,7 @@
                 useGlobalPkgs = true;
                 useUserPackages = true;
                 backupFileExtension = "hm-bak";
+                extraSpecialArgs = { inherit inputs host; };
                 users.rob = import ./home;
               };
             }

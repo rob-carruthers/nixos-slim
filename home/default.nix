@@ -8,6 +8,7 @@
   imports = [
     ./bash.nix
     ./ghostty.nix
+    ./helix.nix
     ./labwc.nix
     ./starship.nix
     ./waybar.nix
