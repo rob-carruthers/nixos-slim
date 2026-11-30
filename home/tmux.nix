@@ -2,6 +2,7 @@
   programs.tmux = {
     enable = true;
     terminal = "ghostty";
+    mouse = true;
     extraConfig = ''
       # Use Ctrl+h and Ctrl+l to move between panes
       bind -n C-h select-pane -L
