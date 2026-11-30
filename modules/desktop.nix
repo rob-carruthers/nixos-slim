@@ -17,7 +17,6 @@
     swaybg
     swayidle
     wl-clipboard
-    wlr-randr
     wlopm
     wofi
   ];

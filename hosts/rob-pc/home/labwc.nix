@@ -1,5 +1,11 @@
+{ lib, pkgs, ... }:
+
 {
   wayland.windowManager.labwc = {
+    autostart = [
+      "${lib.getExe pkgs.kanshi} &"
+      "swaybg -c 3b4252 &"
+    ];
     environment = [
       "XKB_DEFAULT_LAYOUT=us"
     ];
