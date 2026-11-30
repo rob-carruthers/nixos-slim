@@ -1,12 +1,14 @@
 { lib, pkgs, ... }:
 
 {
+  imports = [ ./themes.nix ];
   wayland.windowManager.labwc = {
     enable = true;
     autostart = [
       "${lib.getExe pkgs.waybar} &"
     ];
     environment = [
+      "QT_QPA_PLATFORMTHEME=qt6ct"
       "XCURSOR_THEME=graphite-dark-nord"
     ];
     rc = {
