@@ -11,7 +11,6 @@
     ../../common.nix
     ../../modules/desktop.nix
     ../../modules/development.nix
-    ../../modules/mpd.nix
     ../../modules/printing.nix
     (modulesPath + "/installer/scan/not-detected.nix")
   ];
@@ -82,11 +81,6 @@
   # services.libinput.enable = true;
   users.users.rob = {
     extraGroups = [ "dialout" ];
-    packages = with pkgs; [
-      cantata
-      mpc
-      mpd
-    ];
   };
 
   home-manager.users.rob.imports = [ ./home ];

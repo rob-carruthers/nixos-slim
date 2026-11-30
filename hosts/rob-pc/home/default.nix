@@ -1,3 +1,6 @@
 {
-  imports = [ ./labwc.nix ];
+  imports = [
+    ./labwc.nix
+    ./mpd.nix
+  ];
 }
