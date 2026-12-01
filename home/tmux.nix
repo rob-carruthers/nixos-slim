@@ -1,7 +1,7 @@
 {
   programs.tmux = {
     enable = true;
-    terminal = "ghostty";
+    terminal = "tmux-256color";
     mouse = true;
     extraConfig = ''
       # Use Ctrl+h and Ctrl+l to move between panes
@@ -23,6 +23,8 @@
       # Keep pane borders visually consistent
       set -g pane-border-style 'fg=colour8'
       set -g pane-active-border-style 'fg=colour8'
+
+      set -ga terminal-features ",xterm-ghostty:RGB"
     '';
   };
 }
