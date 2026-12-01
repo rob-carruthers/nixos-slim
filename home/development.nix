@@ -19,7 +19,6 @@ in
 {
   home.packages = [
     pkgs.git
-    pkgs.lazygit
     pkgs.nil
     pkgs.nixfmt
     supercollider
