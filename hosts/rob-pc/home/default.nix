@@ -1,4 +1,5 @@
 {
+  theme.font.size = 10;
   imports = [
     ../../../home/desktop.nix
     ../../../home/development.nix

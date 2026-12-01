@@ -1,3 +1,8 @@
+{ config, ... }:
+
+let
+  font = config.theme.font;
+in
 {
   programs.waybar = {
     enable = true;
@@ -36,7 +41,7 @@
           border: none;
           border-radius: 0;
           font-family: "JetBrainsMonoNL Nerd Font Mono", "Font Awesome 6 Free";
-          font-size: 14px;
+          font-size: ${toString (font.size + 2)}px;
           min-height: 0;
           color: #ffffff;
       }
