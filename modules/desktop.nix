@@ -11,11 +11,4 @@
   fonts.packages = with pkgs; [
     nerd-fonts.jetbrains-mono
   ];
-  environment.systemPackages = with pkgs; [
-    pavucontrol
-    swayidle
-    wl-clipboard
-    wlopm
-    wofi
-  ];
 }

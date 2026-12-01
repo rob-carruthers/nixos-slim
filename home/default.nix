@@ -7,12 +7,8 @@
 
   imports = [
     ./bash.nix
-    ./ghostty.nix
     ./helix.nix
-    ./labwc.nix
-    ./lazygit.nix
     ./starship.nix
     ./tmux.nix
-    ./waybar.nix
   ];
 }
