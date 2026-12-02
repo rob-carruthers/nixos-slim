@@ -3,6 +3,7 @@
 {
   imports = [
     ./users/rob.nix
+    ./modules/security.nix
     (modulesPath + "/installer/scan/not-detected.nix")
   ];
 
