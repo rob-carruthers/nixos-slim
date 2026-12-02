@@ -27,7 +27,7 @@
       ...
     }:
     {
-      nixosConfigurations = nixpkgs.lib.genAttrs [ "rob-pc" "rob-laptop" ] (
+      nixosConfigurations = nixpkgs.lib.genAttrs [ "rob-pc" "rob-laptop" "robcarruthers" ] (
         host:
         nixpkgs.lib.nixosSystem {
           specialArgs = { inherit host; };
