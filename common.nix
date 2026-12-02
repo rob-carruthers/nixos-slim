@@ -23,7 +23,6 @@
 
     loader.efi.canTouchEfiVariables = true;
   };
-  services.bootvine.enable = true;
 
   networking.networkmanager.enable = true;
   systemd.services.NetworkManager-wait-online.enable = false;
@@ -38,21 +37,6 @@
   '';
 
   services.openssh.enable = true;
-  services.avahi = {
-    enable = true;
-    nssmdns4 = true;
-    settings = {
-      publish = {
-        disable-publishing = false;
-        disable-user-service-publishing = false;
-        publish-addresses = true;
-        publish-domain = true;
-        publish-hinfo = true;
-        publish-workstation = true;
-      };
-    };
-  };
-
   services.getty.autologinOnce = true;
   services.getty.autologinUser = "rob";
 
@@ -70,5 +54,4 @@
   };
 
   system.stateVersion = "26.05"; # Did you read the comment?
-  programs.dconf.enable = true;
 }
