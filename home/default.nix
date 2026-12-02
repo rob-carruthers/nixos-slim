@@ -8,6 +8,7 @@
   imports = [
     ./bash.nix
     ./helix.nix
+    ./htop.nix
     ./lazygit.nix
     ./starship.nix
     ./tmux.nix
