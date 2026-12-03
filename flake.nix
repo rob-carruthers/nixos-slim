@@ -42,7 +42,8 @@
                 useUserPackages = true;
                 backupFileExtension = "hm-bak";
                 extraSpecialArgs = { inherit inputs host; };
-                users.rob = import ./home;
+                users.root = import ./home/root.nix;
+                users.rob = import ./home/rob.nix;
               };
             }
           ];
