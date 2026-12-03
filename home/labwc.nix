@@ -5,7 +5,6 @@
   wayland.windowManager.labwc = {
     enable = true;
     autostart = [
-      "${lib.getExe pkgs.waybar} &"
       "${lib.getExe pkgs.swaybg} -c 3b4252 &"
     ];
     environment = [
