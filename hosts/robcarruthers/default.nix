@@ -42,5 +42,5 @@
   services.avahi.enable = false;
   programs.dconf.enable = false;
 
-  home-manager.users.rob.imports = [ ./home ];
+  home-manager.users.rob.imports = [ ./home/rob.nix ];
 }

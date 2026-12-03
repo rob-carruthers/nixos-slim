@@ -1,7 +1,6 @@
 {
   config,
   lib,
-  pkgs,
   modulesPath,
   ...
 }:
@@ -83,7 +82,7 @@
     extraGroups = [ "dialout" ];
   };
 
-  home-manager.users.rob.imports = [ ./home ];
+  home-manager.users.rob.imports = [ ./home/rob.nix ];
   # Enable local access to MPD
   networking.firewall.allowedTCPPorts = [ 6600 ];
 }

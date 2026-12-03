@@ -81,6 +81,6 @@
     evtest
   ];
 
-  home-manager.users.rob.imports = [ ./home ];
+  home-manager.users.rob.imports = [ ./home/rob.nix ];
 
 }
