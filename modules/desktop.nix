@@ -1,9 +1,9 @@
 {
   imports = [
     ./audio.nix
+    ./bootvine.nix
   ];
 
-  services.bootvine.enable = true;
   programs.gtklock.enable = true;
   security.pam.services.gtklock = { };
   programs.dconf.enable = true;
