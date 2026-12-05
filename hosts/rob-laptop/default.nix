@@ -33,5 +33,6 @@
   ];
 
   home-manager.users.rob.imports = [ ./home/rob.nix ];
+  home-manager.users.family.imports = [ ./home/labwc.nix ];
 
 }

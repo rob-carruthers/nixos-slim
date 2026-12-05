@@ -27,6 +27,10 @@
   };
 
   home-manager.users.rob.imports = [ ./home/rob.nix ];
+  home-manager.users.family.imports = [
+    ./home/kanshi.nix
+    ./home/labwc.nix
+  ];
   # Enable local access to MPD
   networking.firewall.allowedTCPPorts = [ 6600 ];
 }
