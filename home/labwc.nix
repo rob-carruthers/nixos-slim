@@ -228,15 +228,33 @@
           {
             "@name" = "Root";
             mousebind = {
-              button = "Left";
-              action = "Press";
+              "@button" = "Right";
+              "@action" = "Press";
+              action = {
+                "@name" = "ShowMenu";
+                "@menu" = "root-menu";
+              };
             };
           }
           {
             "@name" = "Root";
             mousebind = {
-              button = "Right";
-              action = "Press";
+              "@button" = "Left";
+              "@action" = "Press";
+            };
+          }
+          {
+            "@name" = "Root";
+            mousebind = {
+              "@direction" = "Up";
+              "@action" = "Scroll";
+            };
+          }
+          {
+            "@name" = "Root";
+            mousebind = {
+              "@direction" = "Down";
+              "@action" = "Scroll";
             };
           }
         ];
