@@ -25,4 +25,6 @@
       };
     };
   };
+
+  home-manager.users.family = import ../home/family.nix;
 }
