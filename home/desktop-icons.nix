@@ -26,4 +26,13 @@ in
       ${pkgs.glib}/bin/gio set "$dest" metadata::trusted true || true
     done
   '';
+
+  xfconf.settings = {
+    xfce4-desktop = {
+      "desktop-icons/file-icons/show-trash" = false;
+      "desktop-icons/file-icons/show-removable" = false;
+      "desktop-icons/file-icons/show-filesystem" = false;
+    };
+  };
+
 }
