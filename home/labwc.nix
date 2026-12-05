@@ -50,7 +50,7 @@
             "@key" = "W-e";
             action = {
               "@name" = "Execute";
-              "@command" = "pcmanfm-qt";
+              "@command" = "thunar";
             };
           }
           {
