@@ -3,6 +3,7 @@
 {
   imports = [
     ./hardware-configuration.nix
+    ./monitors.nix
     ../../common.nix
     ../../modules/desktop.nix
     ../../modules/development.nix
