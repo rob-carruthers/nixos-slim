@@ -15,7 +15,6 @@
     noto-fonts
     noto-fonts-color-emoji
     pavucontrol
-    swayidle
     wl-clipboard
     wlopm
     wofi
