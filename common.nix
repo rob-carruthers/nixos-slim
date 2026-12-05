@@ -43,8 +43,6 @@
   '';
 
   services.openssh.enable = true;
-  services.getty.autologinOnce = true;
-  services.getty.autologinUser = "rob";
 
   environment.systemPackages = with pkgs; [
     helix

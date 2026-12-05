@@ -2,8 +2,10 @@
   imports = [
     ./audio.nix
     ./bootvine.nix
+    ./gdm.nix
   ];
 
+  programs.labwc.enable = true;
   programs.gtklock.enable = true;
   security.pam.services.gtklock = { };
   programs.dconf.enable = true;
