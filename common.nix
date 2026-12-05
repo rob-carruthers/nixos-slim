@@ -20,7 +20,12 @@
       configurationLimit = 10;
     };
 
-    consoleLogLevel = 3;
+    consoleLogLevel = 0;
+    kernelParams = [
+      "quiet"
+      "udev.log_level=3"
+      "systemd.show_status=auto"
+    ];
 
     loader.efi.canTouchEfiVariables = true;
   };

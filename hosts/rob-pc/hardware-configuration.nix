@@ -12,6 +12,10 @@
   boot.initrd.kernelModules = [ ];
   boot.kernelModules = [ "kvm-amd" ];
   boot.extraModulePackages = [ ];
+  boot.kernelParams = [
+    "memmap=0x10000$0x0002ec1437d0"
+    "memmap=0x100000$0x002ee143950"
+  ];
 
   fileSystems."/" = {
     device = "/dev/disk/by-uuid/88ed434a-a692-447f-9caf-5814016a3305";
