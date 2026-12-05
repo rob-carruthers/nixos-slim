@@ -5,6 +5,7 @@
     ./hardware-configuration.nix
     ./monitors.nix
     ../../common.nix
+    ../../users/family.nix
     ../../modules/desktop.nix
     ../../modules/development.nix
     ../../modules/printing.nix

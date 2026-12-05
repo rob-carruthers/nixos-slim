@@ -4,6 +4,7 @@
   imports = [
     ./hardware-configuration.nix
     ../../common.nix
+    ../../users/family.nix
     ../../modules/battery-conservative.nix
     ../../modules/bluetooth.nix
     ../../modules/desktop.nix
