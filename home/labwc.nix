@@ -5,6 +5,8 @@
   wayland.windowManager.labwc = {
     enable = true;
     autostart = [
+      "systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP XDG_SESSION_TYPE"
+      "systemctl --user restart waybar.service"
       "${lib.getExe pkgs.swaybg} -c 3b4252 &"
     ];
     environment = [
