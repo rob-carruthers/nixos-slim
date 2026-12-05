@@ -26,5 +26,8 @@
     };
   };
 
+  services.gvfs.enable = true;
+  services.udisks2.enable = true;
+
   home-manager.users.family = import ../home/family.nix;
 }

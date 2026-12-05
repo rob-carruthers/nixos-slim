@@ -1,3 +1,5 @@
+{ pkgs, ... }:
+
 {
   home.username = "family";
   home.homeDirectory = "/home/family";
@@ -11,4 +13,17 @@
     ./swayidle.nix
     ./themes.nix
   ];
+
+  home.packages = with pkgs; [
+    noto-fonts
+    noto-fonts-color-emoji
+    pavucontrol
+    wl-clipboard
+    wlopm
+    thunar
+    thunar-volman
+    xfdesktop
+  ];
+
+  fonts.fontconfig.enable = true;
 }

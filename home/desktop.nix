@@ -18,6 +18,9 @@
     wl-clipboard
     wlopm
     wofi
+    thunar
+    thunar-volman
+    xfdesktop
   ];
 
   fonts.fontconfig.enable = true;
