@@ -1,6 +1,7 @@
 {
   imports = [
     ./audio.nix
+    ./avatars.nix
     ./bootvine.nix
     ./gdm.nix
   ];
