@@ -4,6 +4,7 @@
   imports = [
     ./ghostty.nix
     ./labwc.nix
+    ./swayidle.nix
     ./themes.nix
     ./waybar.nix
   ];

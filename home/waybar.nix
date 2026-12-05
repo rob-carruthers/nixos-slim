@@ -144,4 +144,9 @@ in
     '';
 
   };
+
+  systemd.user.services.waybar.Unit = {
+    ConditionEnvironment = "WAYLAND_DISPLAY";
+    StartLimitIntervalSec = 0;
+  };
 }
