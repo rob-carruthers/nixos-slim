@@ -9,6 +9,7 @@
 
   imports = [
     ./bash.nix
+    ./desktop-icons.nix
     ./labwc.nix
     ./swayidle.nix
     ./themes.nix
