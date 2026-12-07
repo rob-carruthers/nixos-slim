@@ -11,6 +11,7 @@
     ../../modules/development.nix
     ../../modules/legion-kb-off.nix
     ../../modules/printing.nix
+    ../../modules/todo-sync.nix
     (modulesPath + "/installer/scan/not-detected.nix")
   ];
 
