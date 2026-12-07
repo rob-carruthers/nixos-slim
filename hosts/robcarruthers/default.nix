@@ -5,6 +5,7 @@
     ./hardware-configuration.nix
     ../../common.nix
     ./security.nix
+    ./webdav.nix
     ../../modules/todo-sync.nix
     (modulesPath + "/profiles/qemu-guest.nix")
   ];
