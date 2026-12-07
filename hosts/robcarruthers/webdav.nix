@@ -7,9 +7,8 @@
     settings = {
       address = "127.0.0.1";
       port = 6065;
-      scope = "/home/rob/todo";
-      modify = true;
-      auth = true;
+      directory = "/home/rob/todo";
+      permissions = "CRUD";
       users = [
         {
           username = "rob";
