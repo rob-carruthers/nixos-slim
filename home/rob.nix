@@ -1,3 +1,5 @@
+{ pkgs, ... }:
+
 {
   home.username = "rob";
   home.homeDirectory = "/home/rob";
@@ -13,4 +15,6 @@
     ./starship.nix
     ./tmux.nix
   ];
+
+  home.packages = [ pkgs.tuxedo ];
 }
