@@ -25,6 +25,10 @@
           "rob-pc"
           "rob-laptop"
         ];
+        versioning = {
+          type = "simple";
+          params.keep = "10";
+        };
       };
     };
   };
