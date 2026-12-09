@@ -3,6 +3,7 @@
     ./audio.nix
     ./avatars.nix
     ./bootvine.nix
+    ./check-updates.nix
     ./gdm.nix
   ];
 
