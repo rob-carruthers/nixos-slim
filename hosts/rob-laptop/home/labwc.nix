@@ -4,6 +4,7 @@
   wayland.windowManager.labwc = {
     environment = [
       "XKB_DEFAULT_LAYOUT=gb"
+      "WLR_DRM_DEVICES=/dev/dri/amd-igpu"
     ];
     rc = {
       libinput = {

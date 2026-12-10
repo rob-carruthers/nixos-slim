@@ -42,6 +42,27 @@
     "nvidia"
     "amdgpu"
   ];
-  hardware.nvidia.open = true;
+
+  services.udev.extraRules = ''
+    KERNEL=="card*", SUBSYSTEM=="drm", DRIVERS=="amdgpu", SYMLINK+="dri/amd-igpu"
+  '';
+
+  hardware.nvidia = {
+    open = true;
+    modesetting.enable = true;
+    powerManagement = {
+      enable = true;
+      finegrained = true;
+    };
+
+    prime = {
+      offload = {
+        enable = true;
+        enableOffloadCmd = true;
+      };
+      amdgpuBusId = "PCI:35:0:0";
+      nvidiaBusId = "PCI:1:0:0";
+    };
+  };
 
 }
