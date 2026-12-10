@@ -1,6 +1,13 @@
-{ config, lib, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 
 {
+  # Kernel 7.3 has an NVIDIA power management bug currently
+  boot.kernelPackages = lib.mkForce pkgs.linuxPackages;
   boot.initrd.availableKernelModules = [
     "nvme"
     "xhci_pci"
