@@ -10,6 +10,7 @@
     };
     path = [
       pkgs.bash
+      pkgs.curl
       pkgs.nix
       pkgs.git
       pkgs.gnugrep
