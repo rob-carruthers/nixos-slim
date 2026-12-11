@@ -1,11 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+online() { curl -sS -o /dev/null --max-time 5 https://github.com; }
+
 for _ in {1..30}; do
-  curl -sfI --max-time 5 https://github.com >/dev/null && break
+  online && break
   sleep 10
 done
-curl -sfI --max-time 5 https://github.com >/dev/null || { echo "no network" >&2; exit 1; }
+online || { echo "no network" >&2; exit 1; }
 
 src=~/code/nixos-slim
 tmp=$(mktemp -d)
