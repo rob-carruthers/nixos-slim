@@ -21,5 +21,8 @@ nix build ".#nixosConfigurations.$HOSTNAME.config.system.build.toplevel" -o "$tm
 
 out=${XDG_CACHE_HOME:-~/.cache}/nix-updates
 mkdir -p "$(dirname "$out")"
-n=$(nix store diff-closures /run/current-system "$tmp/new-system" | grep -c '→' || true)
+updates=$(nix store diff-closures /run/current-system "$tmp/new-system")
+n=$(grep -c '→' <<< "$updates" || true)
 echo "$n" > "$out.tmp" && mv "$out.tmp" "$out"
+list=${XDG_CACHE_HOME:-~/.cache}/nix-updates.list
+printf '%s\n' "$updates" > "$list.tmp" && mv "$list.tmp" "$list"

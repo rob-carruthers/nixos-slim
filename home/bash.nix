@@ -3,6 +3,7 @@
     enable = true;
     shellAliases = {
       tuxedo = "tuxedo /home/rob/todo/todo.txt";
+      nupdates = "cat /home/rob/.cache/nix-updates.list";
     };
     initExtra = ''
       nswitch() {
