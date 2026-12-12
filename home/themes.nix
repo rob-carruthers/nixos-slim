@@ -28,8 +28,8 @@ in
         size = font.size;
       };
       iconTheme = {
-        name = "Memphis98";
-        package = pkgs.memphis98;
+        name = "Papirus-Dark";
+        package = pkgs.papirus-icon-theme;
       };
     };
 
@@ -39,7 +39,7 @@ in
       qt6ctSettings = {
         Appearance = {
           style = "Fusion";
-          icon_theme = "Memphis98";
+          icon_theme = "Papirus-Dark";
         };
         Fonts = {
           general = ''"${font.family},${toString font.size},-1,5,400,0,0,0,0,0,0,0,0,0,0,1"'';

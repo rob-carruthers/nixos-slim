@@ -15,6 +15,7 @@
     nerd-fonts.jetbrains-mono
     noto-fonts
     noto-fonts-color-emoji
+    papirus-icon-theme
     pavucontrol
     wl-clipboard
     wlopm
