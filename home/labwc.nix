@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ lib, pkgs, ... }:
 
 {
   imports = [ ./themes.nix ];
@@ -8,6 +8,7 @@
       "systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP XDG_SESSION_TYPE"
       "systemctl --user restart waybar.service"
       "systemctl --user restart swayidle.service"
+      "${lib.getExe pkgs.swaybg} -c 3b4252 &"
       "xfdesktop &"
     ];
     environment = [
