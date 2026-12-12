@@ -3,6 +3,7 @@
 {
   imports = [
     ./desktop-icons.nix
+    ./dicons.nix
     ./ghostty.nix
     ./labwc.nix
     ./swayidle.nix

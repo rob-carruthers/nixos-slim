@@ -2,6 +2,11 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
+    dicons = {
+      url = "github:maydayv7/dicons";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     helix-config = {
       url = "github:rob-carruthers/helix";
       flake = false;
@@ -21,6 +26,7 @@
   outputs =
     inputs@{
       nixpkgs,
+      dicons,
       helix-config,
       home-manager,
       bootvine,
@@ -42,6 +48,7 @@
                 useUserPackages = true;
                 backupFileExtension = "hm-bak";
                 extraSpecialArgs = { inherit inputs host; };
+                sharedModules = [ inputs.dicons.homeManagerModules.default ];
                 users.root = import ./home/root.nix;
                 users.rob = import ./home/rob.nix;
               };
