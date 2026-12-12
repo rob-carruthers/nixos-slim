@@ -21,7 +21,6 @@ let
   };
 in
 {
-  # remove the home.file."Desktop/..." entries; this replaces them
   home.activation.desktopLaunchers = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
     mkdir -p "$HOME/Desktop"
     for pair in "shutdown:${shutdownItem}" "logout:${logoutItem}" "reboot:${rebootItem}"; do
