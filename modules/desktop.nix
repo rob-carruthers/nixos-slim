@@ -29,7 +29,6 @@
 
   services.gvfs.enable = true;
   services.udisks2.enable = true;
-  programs.xfconf.enable = true;
 
   home-manager.users.family = import ../home/family.nix;
 }

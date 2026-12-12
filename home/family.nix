@@ -10,6 +10,7 @@
   imports = [
     ./bash.nix
     ./desktop-icons.nix
+    ./dicons.nix
     ./labwc.nix
     ./swayidle.nix
     ./themes.nix
@@ -23,7 +24,6 @@
     wlopm
     thunar
     thunar-volman
-    xfdesktop
   ];
 
   fonts.fontconfig.enable = true;
