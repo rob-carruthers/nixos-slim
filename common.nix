@@ -26,7 +26,6 @@
       "udev.log_level=3"
       "systemd.show_status=auto"
     ];
-    kernelPackages = pkgs.linuxPackages_latest;
 
     loader.efi.canTouchEfiVariables = true;
   };
