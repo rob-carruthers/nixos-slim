@@ -1,6 +1,12 @@
 { lib, pkgs, ... }:
 
 let
+  rebootItem = pkgs.makeDesktopItem {
+    name = "reboot";
+    desktopName = "Reboot";
+    exec = "systemctl reboot";
+    icon = "system-reboot";
+  };
   shutdownItem = pkgs.makeDesktopItem {
     name = "shutdown";
     desktopName = "Shut Down";
@@ -18,7 +24,7 @@ in
   # remove the home.file."Desktop/..." entries; this replaces them
   home.activation.desktopLaunchers = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
     mkdir -p "$HOME/Desktop"
-    for pair in "shutdown:${shutdownItem}" "logout:${logoutItem}"; do
+    for pair in "shutdown:${shutdownItem}" "logout:${logoutItem}" "reboot:${rebootItem}"; do
       name="''${pair%%:*}"; pkg="''${pair#*:}"
       dest="$HOME/Desktop/$name.desktop"
       rm -f "$dest"
