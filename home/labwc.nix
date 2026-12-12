@@ -29,7 +29,7 @@
             "@key" = "W-Return";
             action = {
               "@name" = "Execute";
-              "@command" = "ghostty -e tmux";
+              "@command" = "ghostty +new-window -e tmux";
             };
           }
           {

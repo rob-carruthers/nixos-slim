@@ -1,6 +1,7 @@
 {
   programs.ghostty = {
     enable = true;
+    systemd.enable = true;
     settings = {
       font-family = "JetBrainsMonoNL Nerd Font Mono";
       font-size = 12;
@@ -12,6 +13,8 @@
       command = "tmux new-session";
 
       keybind = [ "ctrl+enter=unbind" ];
+
+      quit-after-last-window-closed = false;
 
     };
   };
