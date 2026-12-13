@@ -57,4 +57,15 @@
   hardware.nvidia.open = true;
   services.xserver.videoDrivers = [ "nvidia" ];
 
+  # Enable wake-on-lan for ethernet
+  networking.networkmanager.ensureProfiles.profiles.wired = {
+    connection = {
+      id = "wired";
+      type = "ethernet";
+      interface-name = "enp6s0";
+    };
+    ethernet.wake-on-lan = "64"; # 64 = magic
+    ipv4.method = "auto";
+    ipv6.method = "auto";
+  };
 }
