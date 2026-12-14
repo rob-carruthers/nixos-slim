@@ -15,9 +15,12 @@
   ];
 
   boot = {
-    loader.systemd-boot = {
-      enable = true;
-      configurationLimit = 10;
+    loader = {
+      timeout = 2;
+      systemd-boot = {
+        enable = true;
+        configurationLimit = 10;
+      };
     };
 
     consoleLogLevel = 0;
