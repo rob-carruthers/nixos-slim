@@ -9,6 +9,12 @@
         error_symbol = "[➜](bold red)";
         success_symbol = "[➜](bold green)";
       };
+      hostname = {
+        ssh_only = false;
+      };
+      username = {
+        show_always = true;
+      };
     };
   };
 }
