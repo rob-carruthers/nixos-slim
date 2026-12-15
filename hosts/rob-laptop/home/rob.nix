@@ -3,7 +3,6 @@
   imports = [
     ../../../home/desktop.nix
     ../../../home/development.nix
-    ../../../home/supercollider.nix
     ./labwc.nix
   ];
 }
