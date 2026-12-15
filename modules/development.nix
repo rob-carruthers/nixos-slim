@@ -1,12 +1,7 @@
 { pkgs, ... }:
 
 {
-  programs.nix-ld = {
-    enable = true;
-    libraries = with pkgs; [
-      libpulseaudio
-    ];
-  };
+  programs.nix-ld.enable = true;
 
   systemd.tmpfiles.rules = [
     "d /usr/share/SuperCollider 0755 root root -"

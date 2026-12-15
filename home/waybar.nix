@@ -31,7 +31,7 @@ in
         };
         "custom/pysomebar" = {
           format = "{text}";
-          exec = "rm /run/user/1000/pysomebar.pid; uv run --directory /home/rob/code/pysomebar/ pysomebar";
+          exec = "rm /run/user/1000/pysomebar.pid; nix develop /home/rob/code/pysomebar --command  /home/rob/code/pysomebar/.venv/bin/python  /home/rob/code/pysomebar/.venv/bin/pysomebar";
           tooltip = false;
         };
       };
